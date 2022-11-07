@@ -14,4 +14,4 @@ Welcome to the R_1 wiki!
 
 ![Случайная картинка из Википедии](https://upload.wikimedia.org/wikipedia/commons/b/b7/Ingenuity_sol_045_quad-cropped.png)
 
-[Страница 2](https://github.com/AntonSinica/R_1/wiki/%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-2/_edit)
+[Страница 2](https://github.com/AntonSinica/R_1/wiki/%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-2)
